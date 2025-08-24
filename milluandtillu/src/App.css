@@ -1,0 +1,43 @@
+
+.main {
+  width: 99vw;
+  height: 95vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  background: url("./assets/AI.png") no-repeat center center;
+  background-size: cover; /* Image stretch bina pura cover kare */
+}
+
+#shipra {
+  width: 50vw;
+  height: 80vh;
+  object-fit: cover;
+  display: block;   /* Image ke neeche extra space hata dega */
+  border: none;     /* Border ko hata dega */
+}
+
+
+
+span{
+    /* background: linear-gradient(to right,rgb(243, 82, 84),rgb(0, 255, 76)); */
+    background-color: aliceblue;
+    font-size: 3vmax;
+    background-clip:text ;
+    color: transparent;
+}
+button{
+    width: 120px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+    border-radius: 20px;
+    border: none;
+    background-color:rgb(0, 255, 140);
+    
+}
